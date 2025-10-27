@@ -8,7 +8,7 @@ import {
     MapPinIcon,
     LinkedinIcon,
     GithubIcon,
-    LightBulbIcon,
+    LightbulbIcon,
     SparklesIcon
 } from 'lucide-react';
 import { Input } from '../../ui/Input';
@@ -330,7 +330,7 @@ export const PersonaAwarePersonalInfoStep: React.FC<PersonaAwarePersonalInfoStep
                         {showFieldSuggestions && (
                             <div className="mt-2 p-3 bg-blue-50 border border-blue-200 rounded-md">
                                 <p className="text-sm text-blue-700 mb-2 flex items-center">
-                                    <LightBulbIcon className="w-4 h-4 mr-1" />
+                                    <LightbulbIcon className="w-4 h-4 mr-1" />
                                     Suggestions for {personaConfig.title}:
                                 </p>
                                 <div className="space-y-1">

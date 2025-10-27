@@ -35,9 +35,9 @@ FRONTEND_PID=$!
 cd ..
 
 echo "✅ Servers started successfully!"
-echo "📱 Frontend: http://localhost:3001"
-echo "🔧 Backend API: http://localhost:8080"
-echo "📚 API Docs: http://localhost:8080/docs"
+echo "📱 Frontend: http://localhost:3000"
+echo "🔧 Backend API: http://localhost:8000"
+echo "📚 API Docs: http://localhost:8000/docs"
 echo ""
 echo "Press Ctrl+C to stop all servers"
 

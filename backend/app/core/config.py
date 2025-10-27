@@ -61,9 +61,12 @@ class Settings(BaseSettings):
         default="redis://localhost:6379/0", description="Redis connection URL"
     )
     
+    # Server
+    PORT: int = Field(default=8000, description="Server port")
+
     # Logging
     LOG_LEVEL: str = Field(default="INFO", description="Logging level")
-    
+
     class Config:
         env_file = ".env"
         case_sensitive = True
