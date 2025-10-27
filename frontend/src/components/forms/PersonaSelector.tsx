@@ -3,10 +3,10 @@ import { clsx } from 'clsx';
 import {
     GraduationCapIcon,
     BriefcaseIcon,
-    ArrowPathIcon,
+    RefreshCcwIcon,
     HomeIcon,
     TrendingUpIcon,
-    RocketLaunchIcon,
+    RocketIcon,
     UserIcon,
     CheckIcon
 } from 'lucide-react';
@@ -112,7 +112,7 @@ const personaConfigs: Record<PersonaType, PersonaConfig> = {
         type: PersonaType.CAREER_CHANGER,
         title: 'Career Changer',
         description: 'Transitioning from a different field or industry into a new career path',
-        icon: 'ArrowPathIcon',
+        icon: 'RefreshCcwIcon',
         suggestedFields: ['transferableSkills', 'motivation', 'newSkills', 'training'],
         requiredFields: ['personalInfo', 'experience', 'targetRole', 'skills'],
         templates: {
@@ -193,7 +193,7 @@ const personaConfigs: Record<PersonaType, PersonaConfig> = {
         type: PersonaType.ENTREPRENEUR,
         title: 'Entrepreneur',
         description: 'Business owner or startup founder looking to transition to corporate roles',
-        icon: 'RocketLaunchIcon',
+        icon: 'RocketIcon',
         suggestedFields: ['businessExperience', 'leadership', 'innovation', 'adaptability'],
         requiredFields: ['personalInfo', 'experience', 'targetRole', 'skills'],
         templates: {
@@ -222,10 +222,10 @@ const iconMap = {
     GraduationCapIcon,
     UserIcon,
     BriefcaseIcon,
-    ArrowPathIcon,
+    RefreshCcwIcon,
     HomeIcon,
     TrendingUpIcon,
-    RocketLaunchIcon
+    RocketIcon
 };
 
 export const PersonaSelector: React.FC<PersonaSelectorProps> = ({

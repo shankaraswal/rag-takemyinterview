@@ -126,9 +126,9 @@ docker-compose build --no-cache
 ```
 
 ### Accessing Services
-- **Frontend**: http://localhost:3001
-- **Backend API**: http://localhost:8001
-- **API Documentation**: http://localhost:8001/docs
+- **Frontend**: http://localhost:3000
+- **Backend API**: http://localhost:8000
+- **API Documentation**: http://localhost:8000/docs
 - **Redis**: localhost:6379
 
 ## License

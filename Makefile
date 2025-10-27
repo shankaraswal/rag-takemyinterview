@@ -31,9 +31,9 @@ all:
 	@echo ""
 	@echo "🎉 RAG Interview Prep is ready!"
 	@echo "📊 Services:"
-	@echo "  Frontend:    http://localhost:3001"
-	@echo "  Backend API: http://localhost:8001"
-	@echo "  API Docs:    http://localhost:8001/docs"
+	@echo "  Frontend:    http://localhost:3000"
+	@echo "  Backend API: http://localhost:8000"
+	@echo "  API Docs:    http://localhost:8000/docs"
 	@echo ""
 	@echo "💡 To stop everything: make stop"
 	@echo "💡 To view logs: make logs"
@@ -43,20 +43,20 @@ start:
 	@echo "🚀 Starting RAG Interview Prep services..."
 	docker-compose up -d
 	@echo "✅ Services started!"
-	@echo "Frontend: http://localhost:3001"
-	@echo "Backend:  http://localhost:8001"
+	@echo "Frontend: http://localhost:3000"
+	@echo "Backend:  http://localhost:8000"
 
 # Start backend only
 backend:
 	@echo "🔧 Starting backend service..."
 	docker-compose up -d backend
-	@echo "✅ Backend started! Visit: http://localhost:8001"
+	@echo "✅ Backend started! Visit: http://localhost:8000"
 
 # Start frontend only
 frontend:
 	@echo "🎨 Starting frontend service..."
 	docker-compose up -d frontend
-	@echo "✅ Frontend started! Visit: http://localhost:3001"
+	@echo "✅ Frontend started! Visit: http://localhost:3000"
 
 # Stop all services
 stop:
@@ -160,4 +160,4 @@ setup:
 	@make start
 	@echo ""
 	@echo "🎉 Setup complete! Your development environment is ready."
-	@echo "Visit http://localhost:3001 to see the application."
+	@echo "Visit http://localhost:3000 to see the application."

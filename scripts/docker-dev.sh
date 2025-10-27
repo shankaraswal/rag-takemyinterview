@@ -9,8 +9,8 @@ case "$1" in
         echo "🚀 Starting RAG Interview Prep application..."
         docker-compose up -d
         echo "✅ Application started!"
-        echo "📱 Frontend: http://localhost:3001"
-        echo "🔧 Backend: http://localhost:8001"
+        echo "📱 Frontend: http://localhost:3000"
+        echo "🔧 Backend: http://localhost:8000"
         ;;
     "stop")
         echo "🛑 Stopping RAG Interview Prep application..."
